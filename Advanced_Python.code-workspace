@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": ".."
+	},
+	{
+		"path": "../../Intro_to_Python/Python_Module_Project"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "Knowledge_Check"
+  }
+}
